@@ -1,6 +1,6 @@
 # Campus Mart Assistant (HCCDA-AI Final Lab 2)
 
-**Name:** Muhammmad Ali Usama
+**Name:** Rana Zeeshan
 
 A customer assistant for the Campus Mart supermarket, built with LangChain.
 
